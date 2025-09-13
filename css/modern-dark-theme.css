@@ -1,0 +1,245 @@
+/* modern-dark-theme.css */
+
+/* === Global Styles === */
+body {
+    background: #121212;
+    color: #f0f0f0;
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Card / Glass Effect for Blocks === */
+.cat-wrap,
+.search-form-wrap,
+.section-title-wrap,
+input,
+select,
+button,
+.search-form-select {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* === Section Titles === */
+.section-title-wrap h4,
+.cat-wrap h5 {
+    color: yellowgreen;
+    font-weight: 600;
+    border-left: 4px solid #00bcd4;
+    padding-left: 10px;
+}
+
+/* === Category List Links === */
+.cat-list a {
+    color: #f0f0f0;
+    display: block;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background 0.3s, color 0.3s;
+}
+
+.cat-list a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #00bcd4;
+}
+
+/* === Search Form === */
+.search-form-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+/* Inputs and Selects */
+.input-field,
+.search-form-select {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    min-width: 200px;
+    border-radius: 8px;
+}
+
+.input-field::placeholder {
+    color: #ccc;
+}
+
+/* === Big Search Button === */
+.search-form-submit {
+    background-color: #00bcd4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.search-form-submit:hover {
+    background-color: #0097a7;
+    transform: translateY(-2px);
+}
+
+/* === Slider Banner === */
+#slider-revolution img {
+    border-radius: 12px;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* === Listing Border === */
+.listing-border-bottom {
+    height: 4px !important;
+    background: linear-gradient(to right, #00bcd4, #0056a3);
+    border-radius: 3px;
+    margin-top: 15px;
+}
+
+/* === Footer Styles === */
+footer {
+    background: #1e1e1e;
+    color: #ccc;
+    padding: 30px 0;
+}
+
+footer a {
+    color: #00bcd4;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+/* === Scrollbar === */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00bcd4;
+    border-radius: 10px;
+}
+
+/* === Top Header Bar === */
+.top-header {
+    background-color: #121212 !important;
+    color: #ccc !important;
+    border-bottom: 1px solid #333;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.top-header .fa {
+    color: #00bcd4 !important;
+}
+
+.top-header span,
+.top-header a {
+    color: #ccc !important;
+}
+
+/* === Main Navigation Bar === */
+.wsmain {
+    background-color: #1e1e1e !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.wsmenu > .wsmenu-list > li > a {
+    color: #ccc !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.wsmenu > .wsmenu-list > li > a:hover {
+    color: #00bcd4 !important;
+}
+
+/* === Logo Brightness Filter === */
+.smallogo img {
+    filter: brightness(0) saturate(100%) invert(60%) sepia(100%) saturate(400%) hue-rotate(180deg);
+}
+
+/* === Admin Button in Header === */
+.top-header .admin-btn {
+    background-color: #00bcd4;
+    border: none;
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-left: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.top-header .admin-btn:hover {
+    background-color: #0097a7;
+}
+.search-form-wrap {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #1f1f1f;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.search-form-wrap .select-field-wrap,
+.search-form-wrap .submit-field-wrap {
+    flex: 1;
+    min-width: 180px;
+}
+
+.search-form-wrap .input-field,
+.search-form-select {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #333;
+    color: #fff;
+}
+
+.search-form-select option {
+    background-color: #222;
+    color: #eee;
+}
+
+.search-form-wrap .search-form-submit {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00bcd4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-form-wrap .search-form-submit:hover {
+    background-color: #0097a7;
+}
